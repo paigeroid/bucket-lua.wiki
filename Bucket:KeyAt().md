@@ -1,0 +1,3 @@
+- desc: returns the type at an index
+- returns: Type: `String`
+- args: Index: `Number`
