@@ -1,3 +1,3 @@
-- desc: returns the length of the bucket
-- returns: `Number`
-- args: None
+- desc: returns the type of a key
+- returns: Type: `String`
+- args: Key: `String`
