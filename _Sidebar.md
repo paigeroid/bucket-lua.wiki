@@ -8,6 +8,8 @@
 <br>
 
 > ### Info Functions <br>
+> - [Bucket:Keys()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Keys())
+> - [Bucket:Values()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Values())
 > - [Bucket:Length()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Length())
 > <br>
 >
