@@ -1,7 +1,6 @@
 ---
 # the best wiki to ever wiki
-__the bucket lua wiki__ 
-<br> <br>
+### the bucket lua wiki 
 by paigeroid
 
 <br>
