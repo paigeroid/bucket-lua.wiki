@@ -1,0 +1,3 @@
+- desc: returns the length of the bucket
+- returns: `Number`
+- args: None
