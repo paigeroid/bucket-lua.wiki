@@ -56,7 +56,13 @@ bkt:IndexOf("a") -- 1
 bkt:IndexOf("b") -- 2
 ```
 for string stuff there's a unique syntax for it:
-- (( )) is the start and end of the bucket
-- ( ) is another bucket
-- { } is a table
-- [ ] is a pair
+- (( )) = start and end of the bucket
+- ( ) = another bucket
+- { } = a table
+- [  ] = a pair
+- \* = a key
+
+pairs are represented like this
+```lua
+[ *key => value ]
+```
