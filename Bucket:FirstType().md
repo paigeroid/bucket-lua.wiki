@@ -1,0 +1,4 @@
+- desc: returns the first type
+- returns: Type: `String`
+- args: Offset: `Number`
+- note: you can offset it up
