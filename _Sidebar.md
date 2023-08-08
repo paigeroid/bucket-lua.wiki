@@ -6,4 +6,4 @@
 > - [Bucket.new()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.New())
 
 > ### Functions <br>
-> - [Bucket:Get()](https:)
+> - [Bucket:Get()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Get())
