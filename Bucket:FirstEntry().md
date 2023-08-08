@@ -1,0 +1,4 @@
+- desc: returns the first entry
+- returns: Entry: `Table`
+- args: Offset: `Number`
+- note: you can offset it up
