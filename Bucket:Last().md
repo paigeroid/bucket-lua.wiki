@@ -1,0 +1,4 @@
+- desc: returns the last value
+- returns: Value: `Object`
+- args: Offset: `Number`
+- note: you can offset it down
