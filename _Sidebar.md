@@ -11,10 +11,21 @@
 > - [Bucket:Get()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Get())
 > - [Bucket:GetType()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:GetType())
 > - [Bucket:GetEntry()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:GetEntry())
->
 > <br>
 >
 > - [Bucket:At()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:At())
 > - [Bucket:KeyAt()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:KeyAt())
 > - [Bucket:TypeAt()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:TypeAt())
 > - [Bucket:EntryAt()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:EntryAt())
+> <br>
+>
+> - [Bucket:First()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:First())
+> - [Bucket:FirstKey()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:FirstKey())
+> - [Bucket:FirstType()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:FirstType())
+> - [Bucket:FirstEntry()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:FirstEntry())
+> <br>
+>
+> - [Bucket:Last()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Last())
+> - [Bucket:LastKey()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastKey())
+> - [Bucket:LastType()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastType())
+> - [Bucket:LastEntry()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastEntry())
