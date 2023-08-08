@@ -1,3 +1,3 @@
-- **desc:** makes a new bucket
-- **returns:** Bucket: `Table`
-- **args:** Insides: `Table`
+- desc: makes a new bucket
+- returns: Bucket: `Table`
+- args: Insides: `Table`
