@@ -3,4 +3,4 @@
 [Syntax](https://github.com/paigeroid/bucket-lua/wiki/Syntax) <br>
 
 > __Basics__ <br>
-> [Bucket.new()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.New())
+> - [Bucket.new()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.New())
