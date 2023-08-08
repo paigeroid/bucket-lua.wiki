@@ -5,6 +5,9 @@
 > - [Bucket.new()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.New()) <br>
 > - [Syntax](https://github.com/paigeroid/bucket-lua/wiki/Syntax) <br>
 
-> ### Functions <br>
+> ### Info Functions <br>
 > - [Bucket:Get()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Get())
 > - [Bucket:At()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:At())
+> - [Bucket:KeyAt()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:KeyAt())
+> - [Bucket:TypeAt()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:TypeAt())
+> - [Bucket:EntryAt()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:EntryAt())
