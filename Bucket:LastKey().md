@@ -1,0 +1,4 @@
+- desc: returns the last key
+- returns: Key: `String`
+- args: Offset: `Number`
+- note: you can offset it down
