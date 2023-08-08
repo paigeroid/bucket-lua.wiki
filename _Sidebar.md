@@ -32,3 +32,7 @@
 > - [Bucket:LastKey()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastKey())
 > - [Bucket:LastType()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastType())
 > - [Bucket:LastEntry()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastEntry())
+
+<br>
+
+> ### Info Functions <br>
