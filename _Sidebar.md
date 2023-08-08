@@ -8,6 +8,9 @@
 <br>
 
 > ### Info Functions <br>
+> - [Bucket:Length()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Length())
+> <br>
+>
 > - [Bucket:Get()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Get())
 > - [Bucket:GetType()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:GetType())
 > - [Bucket:GetEntry()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:GetEntry())
