@@ -2,5 +2,5 @@
 [Home](https://github.com/paigeroid/bucket-lua/wiki) <br>
 [Syntax](https://github.com/paigeroid/bucket-lua/wiki/Syntax) <br>
 
-> **Basics** <br>
+> __Basics__ <br>
 > [Bucket.new()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.New())
