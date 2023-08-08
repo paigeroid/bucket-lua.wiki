@@ -1,0 +1,3 @@
+- desc: returns the value at an index
+- returns: Value: `Object`
+- args: Index: `Number`
