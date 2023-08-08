@@ -1,0 +1,4 @@
+- desc: returns the last entry
+- returns: Entry: `Table`
+- args: Offset: `Number`
+- note: you can offset it down
