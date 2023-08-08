@@ -7,3 +7,4 @@
 
 > ### Functions <br>
 > - [Bucket:Get()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Get())
+> - [Bucket:At()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:At())
