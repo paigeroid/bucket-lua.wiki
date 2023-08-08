@@ -1,0 +1,3 @@
+- desc: returns all of the values in a Bucket
+- returns: Values: `Bucket`
+- args: None
