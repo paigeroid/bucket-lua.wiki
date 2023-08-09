@@ -9,5 +9,5 @@ bucket = Bucket.new({
 
 bucket:Get("abc") -- "abc"
 
-bucket:Get("pair") -- "value"
+bucket:Get("key") -- "value"
 ```
