@@ -9,5 +9,5 @@ local bucket = Bucket.new({
 
 bucket:KeyAt(1) -- 1
 
-bucket:At(2) -- "key"
+bucket:KeyAt(2) -- "key"
 ```
