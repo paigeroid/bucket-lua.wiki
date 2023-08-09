@@ -6,7 +6,7 @@
 Bucket[ Bucket:IndexOf( Key ) ]
 ```
 ```lua
-bucket = Bucket.new({
+local bucket = Bucket.new({
     "abc",
     { key = "value" }
 })
