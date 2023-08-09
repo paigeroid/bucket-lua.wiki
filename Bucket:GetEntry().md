@@ -5,3 +5,13 @@
 ```lua
 Bucket[ Bucket:IndexOf( Key ) ]
 ```
+```lua
+bucket = Bucket.new({
+    "abc",
+    { key = "value" }
+})
+
+bucket:GetEntry("abc") -- { 1, "abc", "uni" }
+
+bucket:GetEntry("key") -- { "key", "value", "pair" }
+```
