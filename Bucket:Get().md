@@ -2,7 +2,7 @@
 - returns: Value: `Object`
 - args: Key: `String`
 ```lua
-bucket = Bucket.new({
+local bucket = Bucket.new({
     "abc",
     { key = "value" }
 })
