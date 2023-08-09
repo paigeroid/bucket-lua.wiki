@@ -10,6 +10,7 @@
 > ### Info Functions <br>
 > [Bucket:Keys()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Keys()) <br>
 > [Bucket:Values()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Values()) <br>
+> [Bucket:Entries()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Entries()) <br>
 > [Bucket:Length()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Length()) <br>
 > <br>
 >
