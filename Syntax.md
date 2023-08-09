@@ -66,3 +66,11 @@ pairs are represented like this
 ```lua
 [ *key => value ]
 ```
+tables are represented like this
+```lua
+{ Table (lx) }
+```
+other buckets are represented like this
+```lua
+( Bucket (lx) )
+```
