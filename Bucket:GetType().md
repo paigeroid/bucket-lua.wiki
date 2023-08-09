@@ -9,5 +9,5 @@ bucket = Bucket.new({
 
 bucket:GetType("abc") -- "uni"
 
-bucket:GetType("pair") -- "pair"
+bucket:GetType("key") -- "pair"
 ```
