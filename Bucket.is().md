@@ -2,7 +2,6 @@
 - returns: `Boolean`
 - args: `Object`
 ```lua
-
 local bucket = Bucket.new({ 1, 2, 3 })
 local nonbucket = { 1, 2, 3 }
 
