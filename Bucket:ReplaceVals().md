@@ -6,5 +6,5 @@
 local bucket = Bucket.new({ "abc 123", { ["abc 123"] == "abc 123"} })
 
 -- doesn't change the keys because they're separate
-bucket:ReplaceKeys("123", "def") -- (( "abc def", [ *abc 123 => "abc def" ] ))
+bucket:ReplaceVals("123", "def") -- (( "abc def", [ *abc 123 => "abc def" ] ))
 ```
