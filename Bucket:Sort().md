@@ -15,5 +15,13 @@ local bucket = Bucket.new({
     { key1 = "value" }
 })
 
-bucket:Sort() -- (( ))
+
+-- (( "a", "b", "c", [ *key1 => "value" ], [ *key2 => "value" ], [ *key3 => "value" ], 1, 2, 3 ))
+bucket:Sort()
+
+
+-- (( [ *key3 => "value" ], [ *key2 => "value" ], [ *key1 => "value" ], "c", "b", "a", 3, 2, 1 ))
+bucket:Sort(function(a, b)
+    return b < a
+end)
 ```
