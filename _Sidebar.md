@@ -74,12 +74,6 @@
 <br>
 
 > ### Clone Edit Functions <br>
-> [Bucket:Filter()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Filter()) <br>
-> <br>
->
-> [Bucket:Map()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Map()) <br>
-> [Bucket:MapKeys()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:MapKeys()) <br>
-> <br>
 >
 > [Bucket:Replace()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Replace()) <br>
 > [Bucket:ReplaceKeys()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:ReplaceKeys()) <br>
@@ -92,6 +86,13 @@
 >
 > [Bucket:Sort()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Sort()) <br>
 > [Bucket:SortBy()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:SortBy()) <br>
+> <br>
+>
+> [Bucket:Filter()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Filter()) <br>
+> <br>
+>
+> [Bucket:Map()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Map()) <br>
+> [Bucket:MapKeys()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:MapKeys()) <br>
 > <br>
 >
 > [Bucket:Reverse()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Reverse()) <br>
