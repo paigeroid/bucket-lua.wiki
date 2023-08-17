@@ -42,6 +42,10 @@
 > [Bucket:LastKey()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastKey()) <br>
 > [Bucket:LastType()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastType()) <br>
 > [Bucket:LastEntry()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:LastEntry()) <br>
+> <br>
+>
+> [Bucket:Pour()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Pour()) <br>
+> [Bucket:Dump()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Dump()) <br>
 
 <br>
 
