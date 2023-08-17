@@ -3,7 +3,9 @@
 
 > ### Basics <br>
 > [Bucket.new()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.new()) <br>
+> [Bucket.split()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.split()) <br>
 > [Bucket.raw()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.raw()) <br>
+> [Bucket.is()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.is()) <br>
 > [Syntax](https://github.com/paigeroid/bucket-lua/wiki/Syntax) <br>
 
 <br>
