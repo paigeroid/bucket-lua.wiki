@@ -1,0 +1,3 @@
+- desc: returns a normal table with all of the entries with bucket formatting
+- returns: Entries: `Table`
+- args: None
