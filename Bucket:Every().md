@@ -9,6 +9,10 @@ bucket:Every(function(Key, Value, Index, Type)
 end)
 
 bucket:Every(function(Key, Value, Index, Type)
+    return Value == "d" -- false
+end)
+
+bucket:Every(function(Key, Value, Index, Type)
     return type(Value) == "string" -- true
 end)
 ```
