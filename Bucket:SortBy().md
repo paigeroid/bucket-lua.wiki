@@ -15,7 +15,7 @@ bucket:SortBy(bucket:Values())
 
 
 -- (( [ *user2 => 50 ], [ *user4 => 25 ], [ *user3 => 10 ], [ *user1 => 5 ] ))
-bucket:SortBy(function(a, b)
+bucket:SortBy(bucket:Values(), function(a, b)
     return b < a
 end)
 ```
