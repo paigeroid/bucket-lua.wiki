@@ -10,22 +10,6 @@
 
 <br>
 
-> ### Check Functions <br>
-> [Bucket:Has()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Has()) <br>
-> [Bucket:HasVal()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:HasVal()) <br>
-> <br>
->
-> [Bucket:StartsWith()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:StartsWith()) <br>
-> [Bucket:StartsWithVal()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:StartsWithVal()) <br>
-> [Bucket:EndsWith()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:EndsWith()) <br>
-> [Bucket:EndsWithVal()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:EndsWithVal()) <br>
-> <br>
->
-> [Bucket:Some()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Some()) <br>
-> [Bucket:Every()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Every()) <br>
-
-<br>
-
 > ### Info Functions <br>
 > [Bucket:Keys()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Keys()) <br>
 > [Bucket:Values()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Values()) <br>
@@ -85,6 +69,22 @@
 > <br>
 >
 > [Bucket:Filter()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Filter()) <br>
+
+<br>
+
+> ### Check Functions <br>
+> [Bucket:Has()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Has()) <br>
+> [Bucket:HasVal()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:HasVal()) <br>
+> <br>
+>
+> [Bucket:StartsWith()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:StartsWith()) <br>
+> [Bucket:StartsWithVal()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:StartsWithVal()) <br>
+> [Bucket:EndsWith()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:EndsWith()) <br>
+> [Bucket:EndsWithVal()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:EndsWithVal()) <br>
+> <br>
+>
+> [Bucket:Some()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Some()) <br>
+> [Bucket:Every()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Every()) <br>
 
 <br>
 
