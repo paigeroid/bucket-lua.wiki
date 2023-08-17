@@ -9,7 +9,7 @@ bucket:Some(function(Key, Value, Index, Type)
 end)
 
 bucket:Some(function(Key, Value, Index, Type)
-    return Value == "c" -- false
+    return Value == "d" -- false
 end)
 
 bucket:Some(function(Key, Value, Index, Type)
