@@ -1,4 +1,4 @@
-- desc: filters out things that don't pass a given function
+- desc: filters out entries that don't pass a given function
 - returns: Bucket: `Table`
 - args: `Function`
 ```lua
