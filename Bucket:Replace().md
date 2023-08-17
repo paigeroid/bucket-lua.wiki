@@ -1,4 +1,4 @@
-- desc: replaces mentions of a given
+- desc: replaces mentions of a given string in values
 - returns: Bucket: `Table`
 - args: From: `String`, To: `String`
 - note: clones the original bucket
