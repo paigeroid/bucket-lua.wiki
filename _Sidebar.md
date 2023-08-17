@@ -70,8 +70,10 @@
 >
 > [Bucket:Pop()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Pop()) <br>
 > [Bucket:Shift()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Shift()) <br>
-> <br>
->
+
+<br>
+
+> ### Clone Edit Functions <br>
 > [Bucket:Filter()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Filter()) <br>
 
 <br>
