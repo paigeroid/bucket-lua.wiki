@@ -2,7 +2,8 @@
 ### [Home](https://github.com/paigeroid/bucket-lua/wiki) <br>
 
 > ### Basics <br>
-> [Bucket.new()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.New()) <br>
+> [Bucket.new()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.new()) <br>
+> [Bucket.raw()](https://github.com/paigeroid/bucket-lua/wiki/Bucket.raw()) <br>
 > [Syntax](https://github.com/paigeroid/bucket-lua/wiki/Syntax) <br>
 
 <br>
