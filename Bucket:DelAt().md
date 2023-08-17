@@ -2,5 +2,5 @@
 - returns: None
 - args: Index: `Number`
 ```lua
-bucket:Del(1)
+bucket:DelAt(1)
 ```
