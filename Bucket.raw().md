@@ -1,0 +1,3 @@
+- desc: makes a new bucket without the pair formatting (not recommended)
+- returns: Bucket: `Table`
+- args: Insides: `Table`
