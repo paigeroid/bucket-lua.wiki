@@ -1,0 +1,3 @@
+- desc: makes a clone separate from the main bucket
+- returns: Bucket: `Table`
+- args: None
