@@ -6,11 +6,11 @@
 ```lua
 local bucket = Bucket.new({ "ABC", "DEF", { key == "VALUE"} })
 
-bucket:ToLowerCase() -- (( "abc", "DEF", [ *key => "value" ] ))
+bucket:ToLowerCase() -- (( "abc", "def", [ *key => "value" ] ))
 
-bucket:ToLowerCase(1) -- (( "abc", "DEF", [ *key => "ABC" ] ))
+bucket:ToLowerCase(1) -- (( "abc", "DEF", [ *key => "VALUE" ] ))
 
-bucket:ToLowerCase(1, 2) -- (( "abc", "def", [ *key => "ABC" ] ))
+bucket:ToLowerCase(1, 2) -- (( "abc", "def", [ *key => "VALUE" ] ))
 
-bucket:ToLowerCase(1, 3) -- (( "abc", "DEF", [ *key => "abc" ] ))
+bucket:ToLowerCase(1, 3) -- (( "abc", "DEF", [ *key => "value" ] ))
 ```
