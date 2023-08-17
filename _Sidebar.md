@@ -11,14 +11,14 @@
 <br>
 
 > ### Info Functions <br>
-> [Bucket:ForEach()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:ForEach()) <br>
-> [Bucket:ForBack()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:ForBack()) <br>
-> <br>
->
 > [Bucket:Keys()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Keys()) <br>
 > [Bucket:Values()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Values()) <br>
 > [Bucket:Entries()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Entries()) <br>
 > [Bucket:Length()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Length()) <br>
+> <br>
+>
+> [Bucket:ForEach()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:ForEach()) <br>
+> [Bucket:ForBack()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:ForBack()) <br>
 > <br>
 >
 > [Bucket:Get()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Get()) <br>
