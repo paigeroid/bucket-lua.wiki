@@ -4,7 +4,7 @@
 ```lua
 local bucket = Bucket.new({
     "abc",
-    { key1 = "value" }
+    { key1 = "value1" }
 })
 
 bucket:Has("abc") -- true
