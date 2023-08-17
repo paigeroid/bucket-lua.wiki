@@ -118,8 +118,3 @@
 > ### Dev Functions <br>
 > [Bucket:Clone()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Clone()) <br>
 > [Bucket:Update()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:Update()) <br>
-> <br>
->
-> [Bucket:DelDNU()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:DelDNU()) <br>
-> [Bucket:DelAtDNU()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:DelAtDNU()) <br>
-> [Bucket:DelValDNU()](https://github.com/paigeroid/bucket-lua/wiki/Bucket:DelValDNU()) <br>
